@@ -68,7 +68,7 @@ function App(): React.JSX.Element {
             <hr />
             <ChangeType />
             <hr />
-            {/* <DoubleHalf /> */}
+            <DoubleHalf />
             <hr />
             <ChooseTeam />
             <hr />
