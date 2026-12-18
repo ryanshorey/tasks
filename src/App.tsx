@@ -2,6 +2,10 @@ import React from "react";
 import { Button, Container, Row, Col } from "react-bootstrap";
 import computer from "./computer.svg";
 import "./App.css";
+import { ChangeType } from "./components/ChangeType";
+import { RevealAnswer } from "./components/RevealAnswer";
+import { TwoDice } from "./components/TwoDice";
+import { Counter } from "./components/Counter";
 
 function App(): React.JSX.Element {
     return (
@@ -9,6 +13,7 @@ function App(): React.JSX.Element {
             <header className="App-header">
                 UM COS420 with React Hooks and TypeScript
             </header>
+
             <p>
                 Edit <code>src/App.tsx</code> and save. This page will
                 automatically reload. Ryan Shorey Hello World
@@ -50,6 +55,15 @@ function App(): React.JSX.Element {
                     </Col>
                 </Row>
             </Container>
+
+            <hr />
+            <Counter />
+            <hr />
+            <RevealAnswer />
+            <hr />
+            <TwoDice />
+            <hr />
+            <ChangeType />
         </div>
     );
 }
